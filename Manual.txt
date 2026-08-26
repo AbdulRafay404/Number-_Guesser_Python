@@ -1,0 +1,5 @@
+This Game uses python random libraray to generate a number in aparticular range .
+this game has 5 difficulty levels 
+for more info Examine read.md file
+
+?Developed By Rafay
